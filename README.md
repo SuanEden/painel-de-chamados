@@ -28,6 +28,7 @@ Chamados novos entram na coluna original **Chamados**, mesmo renomeada; se ela f
 | --- | --- |
 | `index.html` | Estrutura da página e das janelas |
 | `css/style.css` | Aparência |
+| `logo.svg` | Logo do topo e ícone da aba |
 | `js/state.js` | Chamados, colunas, gravação e desfazer |
 | `js/files.js` | CSV, backup e mensagem para Teams |
 | `js/board.js` | Quadro, cartões, arrastar e menus |

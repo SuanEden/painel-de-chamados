@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Painel de Chamados | Suan</title>
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="icon" type="image/svg+xml" href="logo.svg?v=4">
+<link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 <header class="topbar">
   <div class="brand">
-    <h1>Meus chamados</h1>
-    <p id="summary"></p>
+    <img src="logo.svg?v=4" alt="" width="42" height="42">
+    <div>
+      <h1>Painel de Chamados</h1>
+      <p id="summary"></p>
+    </div>
   </div>
   <input id="search" type="search" placeholder="Buscar chamado" aria-label="Buscar chamado">
   <div class="filter" role="group" aria-label="Filtrar chamados">
@@ -30,6 +34,7 @@
 <main id="board" class="board" aria-label="Quadro de chamados"></main>
 
 <section id="welcome" class="welcome" hidden>
+  <img src="logo.svg?v=4" alt="" width="84" height="84">
   <h2>Nenhum chamado no painel</h2>
   <p>Cole os números, atualize pela lista em CSV ou importe um backup.</p>
   <div>
@@ -81,9 +86,9 @@
   <div class="dialog-actions"><button type="button" id="colAdd" class="push">+ Nova coluna</button><button type="button" data-close>Cancelar</button><button type="button" id="colSave" class="primary">Salvar colunas</button></div>
 </dialog>
 
-<script src="js/state.js?v=3"></script>
-<script src="js/files.js?v=3"></script>
-<script src="js/board.js?v=3"></script>
-<script src="js/app.js?v=3"></script>
+<script src="js/state.js?v=4"></script>
+<script src="js/files.js?v=4"></script>
+<script src="js/board.js?v=4"></script>
+<script src="js/app.js?v=4"></script>
 </body>
 </html>

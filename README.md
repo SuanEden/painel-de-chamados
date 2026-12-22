@@ -11,3 +11,14 @@ Esta versão publicada **não contém números reais de chamados** no código. O
 Abra `index.html` ou ative GitHub Pages apontando para a raiz da branch main. Abra o painel no site publicado e importe seu backup JSON pelo botão **Importar backup**.
 
 **Atenção:** o armazenamento local é específico do endereço do site e do navegador, não sincroniza automaticamente entre computadores. Faça backups regulares.
+
+## Atualizar os chamados
+
+- **Atualizar pela lista (CSV):** lê a exportação do sistema de chamados e usa somente a coluna `Referência`. Quem já está no painel continua na mesma coluna, e os novos entram em **Chamados**. Se a exportação vier em várias páginas, selecione todos os arquivos juntos.
+- **Importar backup:** restaura um backup JSON.
+
+Nos dois casos o painel mostra o que entra e o que sai, e você escolhe entre **Substituir tudo** (remove o que não está no arquivo) e **Manter os outros**. O botão **Desfazer** volta até 10 importações ou remoções.
+
+Para tirar um único chamado, use o menu ▾ do cartão e escolha **Remover do painel**.
+
+Nunca publique os arquivos CSV no repositório: eles contêm nomes e telefones.

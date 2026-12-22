@@ -23,6 +23,6 @@ Para tirar um único chamado, use o menu ▾ do cartão e escolha **Remover do p
 
 ## Novos e já vistos
 
-Os chamados que entram agora ficam em **verde**, com a etiqueta **NOVO**. Os que já estavam no painel não mudam de cor. A marca sai quando você clica na etiqueta, move o cartão para outra coluna ou usa **Marcar todos como vistos**. Clicar em **Já visto** destaca o cartão de novo. **Ver só os novos** esconde os demais.
+Os chamados que entram agora ficam em **verde**, com a etiqueta **NOVO**. Os que mudam de coluna também ficam em verde, com a etiqueta **MOVIDO**. Os que já estavam na coluna não mudam de cor. A marca sai quando você clica na etiqueta ou usa **Marcar todos como vistos**. Clicar em **Já visto** destaca o cartão de novo. **Ver só os verdes** esconde os demais.
 
 Nunca publique os arquivos CSV no repositório: eles contêm nomes e telefones.

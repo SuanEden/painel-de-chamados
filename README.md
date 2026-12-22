@@ -1,6 +1,6 @@
 # Painel de Chamados
 
-Painel Kanban estático com sete colunas, arrastar e soltar, inclusão em lote, cópia de chamados e resumo para Teams.
+Painel Kanban estático com colunas editáveis, arrastar e soltar, inclusão em lote, cópia de chamados e resumo para Teams.
 
 ## Privacidade
 
@@ -20,6 +20,12 @@ Abra `index.html` ou ative GitHub Pages apontando para a raiz da branch main. Ab
 Nos dois casos o painel mostra o que entra e o que sai, e você escolhe entre **Substituir tudo** (remove o que não está no arquivo) e **Manter os outros**. O botão **Desfazer** volta até 10 importações ou remoções.
 
 Para tirar um único chamado, use o menu ▾ do cartão e escolha **Remover do painel**.
+
+## Colunas
+
+Em **⚙ Colunas** dá para criar, renomear, trocar a cor, mudar a ordem e apagar colunas. Ao apagar uma coluna com chamados, você escolhe para onde eles vão. As colunas também entram no backup, e **Desfazer** volta a edição.
+
+Os chamados novos entram na coluna original **Chamados** (mesmo renomeada) ou, se ela for apagada, na primeira coluna.
 
 ## Novos e já vistos
 
